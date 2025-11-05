@@ -1,0 +1,7 @@
+{
+  "name": "Local Gem Finder",
+  "description": "An application to discover hidden gems like cafes, trails, and markets in any location, powered by real-time local sentiment using the Gemini API.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
